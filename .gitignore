@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+survey-preview-*.json
+survey-backup-*.json
+followup-preview-*.json
+followup-backup-*.json
+tests/node_modules/

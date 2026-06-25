@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Employer survey on AI use, disclosure, verification, and defensible work in graduate recruitment.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>AI in Graduate Hiring: Employer Survey</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="survey-data.js" defer></script>
+  <script src="survey.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#survey-app">Skip to survey</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div>
+        <p class="eyebrow">Middlesex University Business School</p>
+        <h1>AI in Graduate Hiring</h1>
+        <p class="subtitle">Employer views on AI use, disclosure, verification, and defensible work</p>
+      </div>
+      <span id="mode-badge" class="mode-badge" hidden></span>
+    </div>
+  </header>
+
+  <div class="progress-wrap" aria-label="Survey progress">
+    <div class="shell">
+      <div class="progress-meta">
+        <span id="progress-label">Starting survey</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <main id="survey-app" class="shell survey-shell" tabindex="-1">
+    <section class="card loading-card" aria-busy="true">
+      <h2>Loading survey…</h2>
+      <p>Please wait a moment.</p>
+    </section>
+  </main>
+
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>AI-at-Work Toolkit · Employer Survey · Instrument version 2.0</p>
+      <p><a id="footer-privacy-link" href="privacy.html">Privacy and data handling</a></p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="shell noscript-warning">
+      This survey requires JavaScript so that experimental versions can be assigned and questions can be displayed correctly.
+    </div>
+  </noscript>
+</body>
+</html>

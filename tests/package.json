@@ -1,0 +1,11 @@
+{
+  "name": "ai-graduate-hiring-survey-tests",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node smoke_test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}
