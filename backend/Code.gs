@@ -16,9 +16,8 @@
 
 const SPREADSHEET_ID = 'REPLACE_WITH_GOOGLE_SHEET_ID';
 
-// Leave empty during setup. For production, use the exact GitHub Pages origin,
-// for example: ['https://your-account.github.io']
-const ALLOWED_ORIGINS = [];
+// Restricted to the GitHub Pages origin for this project.
+const ALLOWED_ORIGINS = ['https://amazingly.github.io'];
 
 const SHEETS = Object.freeze({
   MAIN: 'MainResponses',
