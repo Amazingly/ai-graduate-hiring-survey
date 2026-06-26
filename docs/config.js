@@ -9,7 +9,7 @@ window.SURVEY_CONFIG = Object.freeze({
   siteVersion: "1.0.0",
 
   // REQUIRED BEFORE LAUNCH: deployed Google Apps Script /exec URL.
-  appsScriptUrl: "",
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxroSQDFHWBXpV7qUGu1K6ndeqG_2nsokED7lWKqe6icmY09q5m69dZqhNJp5KsDV3mmQ/exec",
 
   // REQUIRED BEFORE LAUNCH: participant-information fields.
   pilotMedianMinutes: "",
